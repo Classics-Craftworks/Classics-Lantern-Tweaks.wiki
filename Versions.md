@@ -3,19 +3,19 @@
 ### 1.21.9
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.21.9** | [**v1.0.0**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v1.0.0) |
+| **1.21.9** | [**v2.0.0-beta1**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.0.0-beta1) |
 
 ### 1.21 - 1.21.8
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.21 - 1.21.8** | [**v1.0.0+mc1.20.2**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v1.0.0+mc1.20.2) |
+| **1.21 - 1.21.8** | [**v1.0.0**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v1.0.0) |
 
 ## 1.20
 
 ### 1.20.2 - 1.20.6
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.20.2 - 1.20.6** | [**v1.0.0+mc1.20.2**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v1.0.0+mc1.20.2) |
+| **1.20.2 - 1.20.6** | [**v1.0.0**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v1.0.0) |
 
 ### 1.20 - 1.20.1
 | Minecraft Version | Pack Version |
