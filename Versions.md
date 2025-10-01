@@ -3,7 +3,7 @@
 ### 1.21.9
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.21.9** | [**v2.0.0-beta1**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.0.0-beta1) |
+| **1.21.9** | [**v2.0.0**](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.0.0) |
 
 ### 1.21 - 1.21.8
 | Minecraft Version | Pack Version |
