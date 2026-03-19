@@ -3,7 +3,7 @@
 ### 26.1
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 26.1-snap-1 - 26.1-pre-3 | [v2.2.0-pre1](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.2.0-pre1) |
+| 26.1-snap-1 - 26.1-rc-1 | [v2.2.0-pre1](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.2.0-pre1) |
 
 ## 1.21
 
