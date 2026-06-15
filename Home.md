@@ -8,9 +8,9 @@ This simple pack adjusts the edges of Soul Lanterns (1.16+) and Copper Lanterns 
 
 ## Versions
 
-Here you can find a list of all previous versions of the resource pack.
+Classic's Lantern Tweaks has versions for most Minecraft releases going back to Minecraft 1.17. A list of these older versions can be found [here](https://github.com/Classics-Craftworks/Classics-Lantern-Tweaks/wiki/Versions).
 
-* [Versions](https://github.com/Classics-Craftworks/Classics-Lantern-Tweaks/wiki/Versions)
+Please note that older versions may not have every texture change you see in more recent releases, and support will not be provided for these versions.
 
 ***
 
