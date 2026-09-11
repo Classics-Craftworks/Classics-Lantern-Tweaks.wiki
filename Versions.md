@@ -1,6 +1,6 @@
 ## 2026
 
-### 26.1 - 26.2
+### 26.1 - 26.3
 | Minecraft Version | Pack Version |
 | :--: | :--: |
 | 26.1 - 26.3-rc-2 | [v2.4.0-pre.1](https://modrinth.com/resourcepack/classics-lantern-tweaks/version/v2.4.0-pre.1) |
